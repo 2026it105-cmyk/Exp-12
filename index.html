@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>My Portfolio</h1>
+<p>Web Developer | Programmer | Learner</p>
+</header>
+<nav>
+<a href="#about">About Me</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+
+Web Technology Lab Record | Page 24
+
+<a href="#contact">Contact</a>
+</nav>
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am interested in programming,
+web development and emerging technologies.
+</p>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Python</li>
+</ul>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<ol>
+<li>Student Management System</li>
+<li>Personal Portfolio</li>
+<li>OnlineRegistration System</li>
+</ol>
+</section>
+<section id="contact">
+<h2>Contact Me</h2>
+<form onsubmit="return validateForm()">
+<input type="text" id="name" placeholder="Enter your name">
+<br><br>
+<input type="email" id="email" placeholder="Enter your email">
+<br><br>
+<textarea id="message" placeholder="Enter your message"></textarea>
+<br><br>
+<button type="submit">Send Message</button>
+</form>
+</section>
+<footer>
+<p>© 2026 My Portfolio</p>
+</footer>
+<scriptsrc="script.js"></script>
+
+Web Technology Lab Record | Page 25
+
+</body>
+</html>
+Program - style.css
+body {
+font-family: Arial,sans-serif;
+margin: 0;
+}
+header {
+background-color: #222;
+color: white;
+text-align: center;
+padding: 40px;
+}
+nav {
+text-align: center;
+padding: 20px;
+}
+nav a {
+margin: 15px;
+text-decoration: none;
+}
+section {
+padding:
+30px;
+}
+footer {
+text-align: center;
+padding: 20px;
+background-color:
+#222; color: white;
+}
+Program - script.js
+function validateForm() {
+let name =
+document.getElementById("name").value; let
+email = document.getElementById("email").value;
+let message = document.getElementById("message").value;
+if (name == "" || email == "" || message == "") { alert("Please
+fill in all fields.");
+return false;
+}
+
+Web Technology Lab Record | Page 26
+
+alert("Message submitted successfully!");
+return false;
+}
